@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "panel-sensitivity"
+version = "0.1.0"
+description = "Measure how reader substitutions affect AUROC leaderboards"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = ["numpy>=1.24", "scipy>=1.10"]
+
+[project.optional-dependencies]
+notebook = ["ipykernel>=6", "jupyterlab>=4"]
+
+[project.scripts]
+panel-sensitivity = "panel_sensitivity.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 100
