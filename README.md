@@ -88,4 +88,8 @@ The implementation uses doubled average ranks to handle tied scores. With `p` po
 
 The screen allows any binary vector across tasks. Constraints linking tasks can make the list conservative. Skipped studies can still change individual labels or AUROC values. The guarantee covers one reader on one study at a time, with fixed predictions and majority labels. It does not extend to simultaneous changes, whole-panel swaps, other metrics, clinical quality or population performance. Full panel enumeration defaults to a 10,000-panel cap.
 
+## If the panel also selected the finalists
+
+Changing a panel can change which candidates advance. [Reselect Audit](https://github.com/yavkanade/reselect-audit) shows how to repeat selection and evaluation separately. [Evaluation Controls](https://github.com/yavkanade/eval-controls) checks whether two text-model evaluations scored the same bytes and used comparable energy budgets.
+
 [MIT license](LICENSE). AI was heavily used in the development of this software.
